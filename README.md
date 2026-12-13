@@ -1,8 +1,8 @@
 # AI Driver Safety
 
-A research prototype for webcam based driver drowsiness and distraction cues. The application extracts facial landmarks, applies configurable rules to estimate risk, displays visual/audio alerts, and records events locally. An optional temporal GRU produces an auxiliary prediction after it has collected a feature sequence.
+A computer vision application for webcam-based driver drowsiness and distraction cues. The application extracts facial landmarks, applies configurable rules to estimate risk, displays visual/audio alerts, and records events locally. An optional temporal GRU produces an auxiliary prediction after it has collected a feature sequence.
 
-> **Safety notice:** This is an academic prototype, not a certified driver monitoring or safety system. Do not use it to make driving decisions or claim real-world accuracy. Webcam lighting, camera placement, glasses, face orientation, and individual differences can affect the output.
+> **Operational limitations:** This application is not a certified driver monitoring or safety system. Do not use it to make driving decisions or claim real-world accuracy. Webcam lighting, camera placement, glasses, face orientation, and individual differences can affect the output.
 
 ## Current capabilities
 
@@ -68,7 +68,7 @@ For meaningful evaluation, collect or use appropriately licensed real labeled da
 
 ## Privacy and data
 
-Camera frames are processed locally by this prototype and are not sent to a remote service. Event records are written to the configured local SQLite database. If you use `collect_data.py`, follow applicable consent, privacy, and dataset licensing requirements. Keep personal recordings and derived private data out of Git; the `.gitignore` excludes common local data paths.
+Camera frames are processed locally by the application and are not sent to a remote service. Event records are written to the configured local SQLite database. If you use `collect_data.py`, follow applicable consent, privacy, and dataset licensing requirements. Keep personal recordings and derived private data out of Git; the `.gitignore` excludes common local data paths.
 
 ## Repository layout
 
@@ -91,7 +91,7 @@ ai-driver-safety/
 
 ## Screenshots and demo
 
-For a portfolio README, capture a screenshot of the application using sample/demo conditions with no identifying personal data. Save it in `assets/` and embed it here:
+To document the interface, capture a screenshot of the application using sample/demo conditions with no identifying personal data. Save it in `assets/` and embed it here:
 
 ```markdown
 ![Driver Safety application](assets/driver-safety-demo.png)
