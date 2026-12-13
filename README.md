@@ -4,6 +4,15 @@ A computer vision application for webcam-based driver drowsiness and distraction
 
 > **Operational limitations:** This application is not a certified driver monitoring or safety system. Do not use it to make driving decisions or claim real-world accuracy. Webcam lighting, camera placement, glasses, face orientation, and individual differences can affect the output.
 
+## Interface previews
+
+Source-based illustrations, not captured screenshots or measured outputs.
+
+![Event dashboard](docs/interface-preview-1.svg)
+
+![Event log](docs/interface-preview-2.svg)
+
+
 ## Current capabilities
 
 - Webcam capture with face landmark processing
